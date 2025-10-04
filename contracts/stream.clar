@@ -40,7 +40,7 @@
     })
     (current-stream-id (var-get latest-stream-id))
   )
-    ;; stx-transfer takes in (amount, sender, recipient) arguments
+    ;; Okay stx-transfer takes in (amount, sender, recipient) arguments
     ;; for the `recipient` - we do `(as-contract tx-sender)`
     ;; `as-contract` switches the `tx-sender` variable to be the contract principal
     ;; inside it's scope
